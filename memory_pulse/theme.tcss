@@ -1,0 +1,85 @@
+/* MemoryPulse dark theme */
+
+App {
+    background: #0d1117;
+    color: #e6edf3;
+}
+
+Screen {
+    background: #0d1117;
+    layers: base;
+}
+
+/* Title bar */
+HeaderBar {
+    background: #161b22;
+    color: #58a6ff;
+    height: 1;
+    padding: 0 1;
+}
+
+/* Panel borders */
+ServicePanel,
+JournalPanel,
+HookPanel,
+SessionPanel,
+DiskPanel {
+    border: round #30363d;
+    background: #161b22;
+    color: #e6edf3;
+    margin: 0 0 0 0;
+}
+
+/* Footer */
+Footer {
+    background: #161b22;
+    color: #8b949e;
+    height: 1;
+}
+
+/* Key bindings in footer */
+Footer > .footer--key {
+    background: #21262d;
+    color: #58a6ff;
+}
+
+Footer > .footer--description {
+    color: #8b949e;
+}
+
+/* Scrollbar */
+ScrollBar {
+    background: #161b22;
+    color: #30363d;
+}
+
+ScrollBar > .scrollbar--slider {
+    background: #30363d;
+}
+
+/* Top row panels */
+#top-row {
+    height: auto;
+    layout: horizontal;
+}
+
+#top-row ServicePanel {
+    width: 1fr;
+}
+
+#top-row JournalPanel {
+    width: 1fr;
+}
+
+#top-row HookPanel {
+    width: 1fr;
+}
+
+/* Full-width panels */
+SessionPanel {
+    width: 100%;
+}
+
+DiskPanel {
+    width: 100%;
+}
